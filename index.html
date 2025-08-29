@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>PRAY</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="container">
+
+
+        <div class="place">
+            <h1 class="location" id="city"></h1>
+        </div>
+        <div class=".mid">
+            <div class="timePlace">
+                <p class="date" id="date">friday</p>
+                <p class="history" id="history">18 / 10 / 2025</p>
+            </div>
+
+
+            <div class="times">
+                <div class = "pray">
+                    <div class="name">فجر</div>
+                    <hr class="hr">
+                    <div class="time" id="fagr">11:44 PM</div>
+                </div>
+
+                <div class = "pray" >
+                    <div class="name">شروق</div>
+                    <hr class="hr">
+                    <div class="time" id="shrouq">11:44 PM</div>
+                </div>
+
+                <div class = "pray" id="pray3">
+                    <div class="name">ضهر</div>
+                    <hr class="hr">
+                    <div class="time" id="dhr">11:44 PM</div>
+                </div>
+
+                <div class = "pray" id="pray4">
+                    <div class="name">عصر</div>
+                    <hr class="hr">
+                    <div class="time" id="asr">11:44 PM</div>
+                </div>
+
+                <div class = "pray" id="pray5">
+                    <div class="name">مغرب</div>
+                    <hr class="hr">
+                    <div class="time" id="maghreb">11:44 PM</div>
+                </div>
+
+                <div class = "pray" id="pray6">
+                    <div class="name">العشاء</div>
+                    <hr class="hr">
+                    <div class="time" id="esha">11:44 PM</div>
+                </div>
+            </div>
+
+            
+        </div>
+
+
+            <div class="choose-place">
+        <select id="selectionPart" >
+            <!-- <option value="" disabled selected> choose the place </option> -->
+            <!-- <option value="cairo">القاهرة</option>
+            <option value="giza">الجيزة</option>
+            <option value="alex">الإسكندرية</option> -->
+        </select>
+    </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
